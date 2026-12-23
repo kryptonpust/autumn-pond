@@ -1,0 +1,11 @@
+{
+  "uuid": "autumn-pond@kryptonpust.github.io",
+  "name": "Autumn Pond",
+  "description": "Animated wallpaper: maple leaves drifting on rippling water.\n\nUse your own picture under the water, and adjust ripples, leaf movement and frame rate.",
+  "shell-version": [
+    "50"
+  ],
+  "version-name": "1.2",
+  "settings-schema": "org.gnome.shell.extensions.autumn-pond",
+  "url": "https://github.com/kryptonpust/autumn-pond"
+}

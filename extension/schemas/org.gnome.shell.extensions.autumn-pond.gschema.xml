@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.autumn-pond" path="/org/gnome/shell/extensions/autumn-pond/">
+    <key name="background" type="s"><default>''</default><summary>Picture file under the water; empty for the original pond</summary></key>
+    <key name="fps" type="i"><range min="10" max="240"/><default>60</default><summary>Frame rate limit (never above the screen's own rate)</summary></key>
+    <key name="show-leaves" type="b"><default>true</default><summary>Show the floating leaves</summary></key>
+    <key name="ripple" type="d"><range min="0" max="3"/><default>1.0</default><summary>Water ripple strength</summary></key>
+    <key name="leaf-motion" type="d"><range min="0" max="2"/><default>1.0</default><summary>How far the leaves drift and turn</summary></key>
+  </schema>
+</schemalist>

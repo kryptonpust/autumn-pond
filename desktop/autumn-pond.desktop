@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Autumn Pond Wallpaper
+Comment=Change the live wallpaper's background and motion
+Exec=gnome-extensions prefs autumn-pond@kryptonpust.github.io
+Icon=autumn-pond
+Categories=Settings;
+Keywords=wallpaper;background;leaves;
