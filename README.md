@@ -5,12 +5,14 @@
 A live wallpaper for GNOME: maple leaves drift on rippling water, and now and
 then a drop sends out a ring.
 
-![Screenshot](docs/screenshot.jpg)
+![Maple leaves drifting on rippling water](docs/demo.gif)
 
 - Follows your screen's refresh rate, or a limit you choose
 - Put your own picture under the water
 - Adjust the ripples and leaf movement, or hide the leaves
 - Pauses when a maximized or fullscreen window covers it
+
+![Autumn Pond on an Ubuntu desktop](docs/screenshot.jpg)
 
 **Requires GNOME 50.** Works on Wayland, where most live wallpaper tools do not.
 
